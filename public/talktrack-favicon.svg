@@ -1,0 +1,32 @@
+<svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main Circle Background -->
+  <circle cx="50" cy="50" r="45" fill="url(#talktrackGradient)" stroke="rgba(255,255,255,0.2)" strokeWidth="2"/>
+  
+  <!-- Chat Bubble 1 -->
+  <path d="M25 35 L45 35 Q50 35 50 40 L50 45 Q50 50 45 50 L30 50 L25 55 L25 40 Q25 35 30 35 Z" fill="rgba(255,255,255,0.9)"/>
+  
+  <!-- Chat Bubble 2 -->
+  <path d="M55 25 L75 25 Q80 25 80 30 L80 35 Q80 40 75 40 L60 40 L55 45 L55 30 Q55 25 60 25 Z" fill="rgba(255,255,255,0.7)"/>
+  
+  <!-- Analytics Lines -->
+  <path d="M20 65 L30 60 L40 68 L50 55 L60 62 L70 58 L80 65" stroke="rgba(255,255,255,0.8)" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round"/>
+  
+  <!-- Data Points -->
+  <circle cx="30" cy="60" r="2" fill="rgba(255,255,255,0.9)"/>
+  <circle cx="40" cy="68" r="2" fill="rgba(255,255,255,0.9)"/>
+  <circle cx="50" cy="55" r="2" fill="rgba(255,255,255,0.9)"/>
+  <circle cx="60" cy="62" r="2" fill="rgba(255,255,255,0.9)"/>
+  <circle cx="70" cy="58" r="2" fill="rgba(255,255,255,0.9)"/>
+  
+  <!-- Central T Letter -->
+  <text x="50" y="50" textAnchor="middle" dominantBaseline="central" fill="rgba(255,255,255,0.95)" fontSize="16" fontWeight="bold" fontFamily="Arial, sans-serif">T</text>
+  
+  <!-- Gradient Definition -->
+  <defs>
+    <linearGradient id="talktrackGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#3b82f6"/>
+      <stop offset="50%" stopColor="#8b5cf6"/>
+      <stop offset="100%" stopColor="#06b6d4"/>
+    </linearGradient>
+  </defs>
+</svg>
