@@ -25,7 +25,7 @@ export function TalkTrackLogo({
       scale: 1,
       rotate: 0,
       transition: {
-        type: "spring",
+        type: "spring" as const,
         stiffness: 260,
         damping: 20,
         duration: 0.8,
@@ -44,7 +44,7 @@ export function TalkTrackLogo({
       pathLength: 1,
       opacity: 1,
       transition: {
-        pathLength: { duration: 2, ease: "easeInOut" },
+        pathLength: { duration: 2, ease: "easeInOut" as const },
         opacity: { duration: 0.5 },
       },
     },
@@ -57,7 +57,7 @@ export function TalkTrackLogo({
       y: 0,
       transition: {
         delay: 0.3,
-        type: "spring",
+        type: "spring" as const,
         stiffness: 300,
         damping: 15,
       },

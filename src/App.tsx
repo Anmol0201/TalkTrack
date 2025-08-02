@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { ThemeProvider } from "@/components/theme-provider";
 import { ModeToggle } from "@/components/mode-toggle";
 import { FileUpload } from "@/components/file-upload";
@@ -18,7 +18,6 @@ import {
   MessageSquare,
   TrendingUp,
   Users,
-  Calendar,
   Sparkles,
   BarChart3,
   Clock,
@@ -27,11 +26,9 @@ import {
   Search,
   Filter,
   Heart,
-  Laugh,
   Angry,
   Smile,
   Star,
-  Share2,
   FileText,
   MessageCircle,
 } from "lucide-react";
@@ -42,7 +39,6 @@ function App() {
   const [selectedUser, setSelectedUser] = useState<string>("Overall");
   const [processor] = useState(() => new WhatsAppProcessor());
   const [searchTerm, setSearchTerm] = useState("");
-  const [dateRange, setDateRange] = useState({ start: "", end: "" });
   const [isLoading, setIsLoading] = useState(false);
   const [currentView, setCurrentView] = useState<
     "overview" | "timeline" | "insights" | "sentiment"
@@ -101,20 +97,6 @@ function App() {
       : [];
   const emojiData =
     chatData.length > 0 ? processor.emojiAnalysis(selectedUser, chatData) : [];
-
-  // New features
-  const filteredData = chatData.filter((msg) => {
-    if (
-      searchTerm &&
-      !msg.message.toLowerCase().includes(searchTerm.toLowerCase())
-    )
-      return false;
-    if (dateRange.start && new Date(msg.date) < new Date(dateRange.start))
-      return false;
-    if (dateRange.end && new Date(msg.date) > new Date(dateRange.end))
-      return false;
-    return true;
-  });
 
   const responseTimes =
     chatData.length > 0 ? calculateResponseTimes(chatData) : [];
@@ -641,8 +623,7 @@ function App() {
                   },
                 ].map(
                   (
-                    { icon: Icon, title, description, gradient, delay },
-                    index
+                    { icon: Icon, title, description, gradient, delay }
                   ) => (
                     <motion.div
                       key={title}
